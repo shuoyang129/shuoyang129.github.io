@@ -36,6 +36,14 @@ A scheduled GitHub Action fetches Google Scholar citation data. If Scholar block
 
 Set the repository secret `GOOGLE_SCHOLAR_ID` to the Scholar user id (`JJEEfUIAAAAJ`).
 
+GitHub Actions shared IPs are often blocked by Google Scholar (`HTTP 403`). When that happens, refresh the stats from your own machine:
+
+```bash
+bash google_scholar_crawler/update_local.sh
+```
+
+The script runs `google_scholar_crawler/main.py`, checks that the JSON is valid, and pushes only `gs_data.json` and `gs_data_shieldsio.json` to `origin/google-scholar-stats` from a temporary worktree. Your current branch is left untouched. `GOOGLE_SCHOLAR_ID` defaults to the id in `_config.yml` (`JJEEfUIAAAAJ`). If your shell already exports `HTTP_PROXY` or `HTTPS_PROXY`, the crawler uses them.
+
 ## Template credit
 
 This site is based on [AcadHomepage](https://github.com/RayeRen/acad-homepage.github.io) by Yi Ren, with later layout changes for this homepage. Font Awesome, Minimal Mistakes, and Academic Pages are used under their respective licenses.

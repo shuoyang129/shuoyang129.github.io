@@ -37,25 +37,25 @@ excerpt: ""
 
 <div class="ml-news" markdown="1">
 - *2026.12* 一项 <span>具身机器人空间语义定位（3D grounding）与交互消歧</span> 研究获批 2027 年度 <span class="venue">广东省自然科学基金</span> 面上项目！
-- *2026.12* <a href="https://arxiv.org/abs/2612.41753"><span>多末端执行器三维可供性定位基准</span></a> 论文被 <span class="venue">AAAI</span> 2027 录用（<span class="venue">CCF-A</span>）！
-- *2026.10* <a href="https://link.springer.com/article/10.1007/s11263-026-03083-9"><span>语言驱动的动作定位</span></a> 论文被 <span class="venue">IJCV</span> 2026 录用（<span class="venue">CCF-A, 中科院一区, JCR Q1, IF=10.3</span>）！
-- *2026.07* <a href="https://www.sciencedirect.com/science/article/pii/S1077314226002432"><span>开放词汇多标签动作识别</span></a> 论文被 <span class="venue">CVIU</span> 2026 录用（<span class="venue">CCF-B, JCR Q2, IF=3.6</span>）！
-- *2026.05* <a href="https://openreview.net/forum?id=tkOMvqB6E9"><span>交互式三维场景定位（3D grounding）框架与数据集</span></a> 论文被 <span class="venue">ICML</span> 2026 录用（<span class="venue">CCF-A</span>）！
-- *2025.12* <a href="https://www.sciencedirect.com/science/article/abs/pii/S0031320325016498"><span>无图像多标签图像识别</span></a> 论文被 <span class="venue">Pattern Recognition</span> 2026 录用（<span class="venue">中科院一区, JCR Q1, IF=7.6</span>）！
-- *2025.06* <a href="https://openaccess.thecvf.com/content/ICCV2025/papers/Tian_LLM-enhanced_Action-aware_Multi-modal_Prompt_Tuning_for_Image-Text_Matching_ICCV_2025_paper.pdf"><span>图像—文本匹配</span></a> 论文被 <span class="venue">ICCV</span> 2025 录用（<span class="venue">CCF-A</span>）！
-- *2025.04* <a href="https://www.ijcai.org/proceedings/2025/0223.pdf"><span>开放词汇视频视觉关系检测</span></a> 论文被 <span class="venue">IJCAI</span> 2025 录用（<span class="venue">CCF-A</span>）！
-- *2025.04* <a href="https://ieeexplore.ieee.org/abstract/document/10966052/"><span>开放词汇视频视觉关系检测</span></a> 论文发表于 <span class="venue">IEEE TPAMI</span> 2025（<span class="venue">CCF-A, 中科院一区, JCR Q1, IF=20.8</span>）！
-- *2025.01* <a href="https://crad.ict.ac.cn/article/cstr/32373.14.issn1000-1239.202440522"><span>开放词汇多标签动作分类</span></a> 论文发表于 <span class="venue">《计算机研究与发展》</span> 2025（CCF-A 中文期刊, IF=2.65）！
-- *2024.12* <a href="https://ojs.aaai.org/index.php/AAAI/article/view/32727"><span>视频摘要</span></a> 论文被 <span class="venue">AAAI</span> 2025 录用（<span class="venue">CCF-A</span>）！
-- *2024.10* <a href="https://ieeexplore.ieee.org/abstract/document/10740465"><span>图像—文本匹配</span></a> 论文被 <span class="venue">IEEE SPL</span> 2024 录用（<span class="venue">JCR Q2, 中科院三区, IF=3.2</span>）！
-- *2024.10* <a href="https://link.springer.com/chapter/10.1007/978-981-97-8620-6_38"><span>语言驱动的动作定位</span></a> 论文被 <span class="venue">PRCV</span> 2024 录用（CCF-C）！
+- *2026.12*&nbsp; <a href="https://arxiv.org/abs/2612.41753"><span>多末端执行器三维可供性定位基准</span></a> 论文被 <span class="venue">AAAI</span> 2027 录用（<span class="venue">CCF-A</span>）！
+- *2026.10*&nbsp; <a href="https://link.springer.com/article/10.1007/s11263-026-03083-9"><span>语言驱动的动作定位</span></a> 论文被 <span class="venue">IJCV</span> 2026 录用（<span class="venue">CCF-A, 中科院一区, JCR Q1, IF=10.3</span>）！
+- *2026.07*&nbsp; <a href="https://www.sciencedirect.com/science/article/pii/S1077314226002432"><span>开放词汇多标签动作识别</span></a> 论文被 <span class="venue">CVIU</span> 2026 录用（<span class="venue">CCF-B, JCR Q2, IF=3.6</span>）！
+- *2026.05*&nbsp; <a href="https://openreview.net/forum?id=tkOMvqB6E9"><span>交互式三维场景定位（3D grounding）框架与数据集</span></a> 论文被 <span class="venue">ICML</span> 2026 录用（<span class="venue">CCF-A</span>）！
+- *2025.12*&nbsp; <a href="https://www.sciencedirect.com/science/article/abs/pii/S0031320325016498"><span>无图像多标签图像识别</span></a> 论文被 <span class="venue">Pattern Recognition</span> 2026 录用（<span class="venue">中科院一区, JCR Q1, IF=7.6</span>）！
+- *2025.06*&nbsp; <a href="https://openaccess.thecvf.com/content/ICCV2025/papers/Tian_LLM-enhanced_Action-aware_Multi-modal_Prompt_Tuning_for_Image-Text_Matching_ICCV_2025_paper.pdf"><span>图像—文本匹配</span></a> 论文被 <span class="venue">ICCV</span> 2025 录用（<span class="venue">CCF-A</span>）！
+- *2025.04*&nbsp; <a href="https://www.ijcai.org/proceedings/2025/0223.pdf"><span>开放词汇视频视觉关系检测</span></a> 论文被 <span class="venue">IJCAI</span> 2025 录用（<span class="venue">CCF-A</span>）！
+- *2025.04*&nbsp; <a href="https://ieeexplore.ieee.org/abstract/document/10966052/"><span>开放词汇视频视觉关系检测</span></a> 论文发表于 <span class="venue">IEEE TPAMI</span> 2025（<span class="venue">CCF-A, 中科院一区, JCR Q1, IF=20.8</span>）！
+- *2025.01*&nbsp; <a href="https://crad.ict.ac.cn/article/cstr/32373.14.issn1000-1239.202440522"><span>开放词汇多标签动作分类</span></a> 论文发表于 <span class="venue">《计算机研究与发展》</span> 2025（CCF-A 中文期刊, IF=2.65）！
+- *2024.12*&nbsp; <a href="https://ojs.aaai.org/index.php/AAAI/article/view/32727"><span>视频摘要</span></a> 论文被 <span class="venue">AAAI</span> 2025 录用（<span class="venue">CCF-A</span>）！
+- *2024.10*&nbsp; <a href="https://ieeexplore.ieee.org/abstract/document/10740465"><span>图像—文本匹配</span></a> 论文被 <span class="venue">IEEE SPL</span> 2024 录用（<span class="venue">JCR Q2, 中科院三区, IF=3.2</span>）！
+- *2024.10*&nbsp; <a href="https://link.springer.com/chapter/10.1007/978-981-97-8620-6_38"><span>语言驱动的动作定位</span></a> 论文被 <span class="venue">PRCV</span> 2024 录用（CCF-C）！
 - *2024.06* 毕业于北京理工大学，入职 <a href="https://www.smbu.edu.cn/info/5731/106871.htm">深圳北理莫斯科大学</a> 任副教授。
-- *2024.02* <a href="https://ieeexplore.ieee.org/document/10449438"><span>语言驱动的动作定位</span></a> 论文被 <span class="venue">IEEE TMM</span> 2024 录用（<span class="venue">中科院一区, JCR Q1, IF=7.3</span>）！
-- *2023.12* <a href="https://ojs.aaai.org/index.php/AAAI/article/view/28472"><span>开放词汇视频视觉关系检测</span></a> 论文被 <span class="venue">AAAI</span> 2024 录用（<span class="venue">CCF-A</span>）！
-- *2023.07* <a href="https://dl.acm.org/doi/10.1145/3581783.3612512"><span>帧监督语言驱动的动作定位</span></a> 论文被 <span class="venue">ACM MM</span> 2023 录用（<span class="venue">CCF-A</span>）！
-- *2022.04* <a href="http://arxiv.org/abs/2205.05854"><span>语言驱动的动作定位</span></a> 论文被 <span class="venue">IJCAI</span> 2022 录用（<span class="venue">CCF-A</span>）！
+- *2024.02*&nbsp; <a href="https://ieeexplore.ieee.org/document/10449438"><span>语言驱动的动作定位</span></a> 论文被 <span class="venue">IEEE TMM</span> 2024 录用（<span class="venue">中科院一区, JCR Q1, IF=7.3</span>）！
+- *2023.12*&nbsp; <a href="https://ojs.aaai.org/index.php/AAAI/article/view/28472"><span>开放词汇视频视觉关系检测</span></a> 论文被 <span class="venue">AAAI</span> 2024 录用（<span class="venue">CCF-A</span>）！
+- *2023.07*&nbsp; <a href="https://dl.acm.org/doi/10.1145/3581783.3612512"><span>帧监督语言驱动的动作定位</span></a> 论文被 <span class="venue">ACM MM</span> 2023 录用（<span class="venue">CCF-A</span>）！
+- *2022.04*&nbsp; <a href="http://arxiv.org/abs/2205.05854"><span>语言驱动的动作定位</span></a> 论文被 <span class="venue">IJCAI</span> 2022 录用（<span class="venue">CCF-A</span>）！
 - *2021.06* 加入 <a href="https://wuxinxiao.github.io/">吴心筱</a> 教授课题组。
-- *2020.03* <a href="https://arxiv.org/abs/2003.08177"><span>行人重识别</span></a> 论文被 <span class="venue">CVPR</span> 2020 录用（<span class="venue">CCF-A</span>）！
+- *2020.03*&nbsp; <a href="https://arxiv.org/abs/2003.08177"><span>行人重识别</span></a> 论文被 <span class="venue">CVPR</span> 2020 录用（<span class="venue">CCF-A</span>）！
 </div>
 <div class="ml-more ml-news-more" hidden>
   <button type="button" class="ml-more-toggle ml-news-toggle" aria-controls="news" aria-expanded="false"

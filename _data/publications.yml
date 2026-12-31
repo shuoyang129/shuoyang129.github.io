@@ -9,7 +9,7 @@
   venue: AAAI Conference on Artificial Intelligence
   venue_short: AAAI
   year: 2027
-  thumb: /images/AAAI2027.png
+  thumb: /resources/thumbs/AAAI2027.png
   scholar: "JJEEfUIAAAAJ:Zph67rFs4hoC"
   selected: true
   links:
@@ -17,7 +17,7 @@
     - { name: Project, url: "https://n6isy.github.io/EEAfford-page/" }
     - { name: Code, url: "https://github.com/N6isy/EEAfford" }
     - { name: Dataset, url: "https://huggingface.co/datasets/liuzhuoqing/EEAfford-Dataset" }
-  bib: /images/AAAI2027.bib
+  bib: /resources/bibs/AAAI2027.bib
 
 - badge: IJCV 2026
   title: "LLM-Powered Query Expansion for Enhancing Boundary Prediction in Language-Driven Action Localization"
@@ -26,12 +26,12 @@
   venue: International Journal of Computer Vision
   venue_short: IJCV
   year: 2026
-  thumb: /images/IJCV2026.png
+  thumb: /resources/thumbs/IJCV2026.png
   scholar: "JJEEfUIAAAAJ:MXK_kJrjxJIC"
   selected: true
   links:
     - { name: Paper, url: "https://arxiv.org/abs/2505.24282" }
-  bib: /images/IJCV2026.bib
+  bib: /resources/bibs/IJCV2026.bib
 
 - badge: ICML 2026
   title: "AmbiRefer3D: 3D Visual Grounding with Referential Ambiguity"
@@ -40,13 +40,13 @@
   venue: International Conference on Machine Learning
   venue_short: ICML
   year: 2026
-  thumb: /images/ICML2026.jpg
+  thumb: /resources/thumbs/ICML2026.jpg
   scholar: "JJEEfUIAAAAJ:kNdYIx-mwKoC"
   selected: true
   links:
     - { name: Paper, url: "https://openreview.net/forum?id=tkOMvqB6E9" }
     - { name: Project, url: "https://yearnallover.github.io/ambirefer/" }
-  bib: /images/ICML2026.bib
+  bib: /resources/bibs/ICML2026.bib
 
 - badge: PR 2026
   title: "Image-free Multi-label Image Recognition via LLM-powered Hierarchical Prompt Tuning"
@@ -55,13 +55,13 @@
   venue: Pattern Recognition
   venue_short: PR
   year: 2026
-  thumb: /images/PR2026.jpg
+  thumb: /resources/thumbs/PR2026.jpg
   scholar: "JJEEfUIAAAAJ:8k81kl-MbHgC"
   selected: true
   links:
-    - { name: Paper, url: "/images/PR2026.pdf" }
+    - { name: Paper, url: "/resources/pdfs/PR2026.pdf" }
     - { name: Code, url: "https://github.com/shuoyang129/image-free-multi-label-image-recognition" }
-  bib: /images/PR2026.bib
+  bib: /resources/bibs/PR2026.bib
 
 - badge: ICCV 2025
   title: "LLM-enhanced Action-aware Multi-modal Prompt Tuning for Image-Text Matching"
@@ -70,13 +70,13 @@
   venue: International Conference on Computer Vision
   venue_short: ICCV
   year: 2025
-  thumb: /images/ICCV2025.png
+  thumb: /resources/thumbs/ICCV2025.png
   scholar: "JJEEfUIAAAAJ:0EnyYjriUFMC"
   selected: true
   links:
     - { name: Paper, url: "https://arxiv.org/abs/2506.23502" }
     - { name: Code, url: "https://github.com/Mengxiao-Tian/LAMP" }
-  bib: /images/ICCV2025.bib
+  bib: /resources/bibs/ICCV2025.bib
 
 - badge: IJCAI 2025
   title: "METOR: A Unified Framework for Mutual Enhancement of Objects and Relationships in Open-vocabulary Video Visual Relationship Detection"
@@ -85,13 +85,13 @@
   venue: International Joint Conference on Artificial Intelligence
   venue_short: IJCAI
   year: 2025
-  thumb: /images/IJCAI2025.png
+  thumb: /resources/thumbs/IJCAI2025.png
   scholar: "JJEEfUIAAAAJ:hqOjcs7Dif8C"
   selected: true
   links:
     - { name: Paper, url: "https://arxiv.org/abs/2505.06663" }
     - { name: Code, url: "https://github.com/wangyongqi558/METOR" }
-  bib: /images/IJCAI2025.bib
+  bib: /resources/bibs/IJCAI2025.bib
 
 - badge: TPAMI 2025
   title: "End-to-end Open-vocabulary Video Visual Relationship Detection using Multi-modal Prompting"
@@ -100,14 +100,14 @@
   venue: IEEE Transactions on Pattern Analysis and Machine Intelligence
   venue_short: TPAMI
   year: 2025
-  thumb: /images/TPAMI2025.png
+  thumb: /resources/thumbs/TPAMI2025.png
   scholar: "JJEEfUIAAAAJ:LkGwnXOMwfcC"
   selected: true
   links:
     - { name: Paper, url: "https://arxiv.org/abs/2409.12499" }
-    - { name: PDF, url: "/images/TPAMI2025.pdf" }
+    - { name: PDF, url: "/resources/pdfs/TPAMI2025.pdf" }
     - { name: Code, url: "https://github.com/wangyongqi558/EOV-MMP-VidVRD" }
-  bib: /images/TPAMI2025.bib
+  bib: /resources/bibs/TPAMI2025.bib
 
 - badge: AAAI 2025
   title: "Video Summarization using Denoising Diffusion Probabilistic Model"
@@ -116,13 +116,13 @@
   venue: AAAI Conference on Artificial Intelligence
   venue_short: AAAI
   year: 2025
-  thumb: /images/AAAI2025.png
+  thumb: /resources/thumbs/AAAI2025.png
   scholar: "JJEEfUIAAAAJ:UebtZRa9Y70C"
   selected: true
   links:
     - { name: Paper, url: "https://ojs.aaai.org/index.php/AAAI/article/view/32727" }
-    - { name: PDF, url: "/images/AAAI2025.pdf" }
-  bib: /images/AAAI2025.bib
+    - { name: PDF, url: "/resources/pdfs/AAAI2025.pdf" }
+  bib: /resources/bibs/AAAI2025.bib
 
 - badge: TMM 2024
   title: "Dynamic Pathway for Query-Aware Feature Learning in Language-Driven Action Localization"
@@ -131,12 +131,12 @@
   venue: IEEE Transactions on Multimedia
   venue_short: TMM
   year: 2024
-  thumb: /images/TMM24.png
+  thumb: /resources/thumbs/TMM24.png
   scholar: "JJEEfUIAAAAJ:eQOLeE2rZwMC"
   selected: true
   links:
-    - { name: Paper, url: "/images/TMM24.pdf" }
-  bib: /images/TMM24.bib
+    - { name: Paper, url: "/resources/pdfs/TMM24.pdf" }
+  bib: /resources/bibs/TMM24.bib
 
 - badge: AAAI 2024
   title: "Multi-Modal Prompting for Open-Vocabulary Video Visual Relationship Detection"
@@ -145,14 +145,14 @@
   venue: AAAI Conference on Artificial Intelligence
   venue_short: AAAI
   year: 2024
-  thumb: /images/AAAI24.png
+  thumb: /resources/thumbs/AAAI24.png
   scholar: "JJEEfUIAAAAJ:_FxGoFyzp5QC"
   selected: true
   links:
     - { name: Paper, url: "https://ojs.aaai.org/index.php/AAAI/article/view/28472/28919" }
-    - { name: PDF, url: "/images/AAAI2024.pdf" }
+    - { name: PDF, url: "/resources/pdfs/AAAI2024.pdf" }
     - { name: Code, url: "https://github.com/wangyongqi558/MMP_OV_VidVRD" }
-  bib: /images/AAAI24.bib
+  bib: /resources/bibs/AAAI24.bib
 
 - badge: ACM MM 2023
   title: "Probability Distribution Based Frame-supervised Language-driven Action Localization"
@@ -161,13 +161,13 @@
   venue: ACM International Conference on Multimedia
   venue_short: ACM MM
   year: 2023
-  thumb: /images/MM23.png
+  thumb: /resources/thumbs/MM23.png
   scholar: "JJEEfUIAAAAJ:YsMSGLbcyi4C"
   selected: true
   links:
-    - { name: Paper, url: "/images/MM23.pdf" }
+    - { name: Paper, url: "/resources/pdfs/MM23.pdf" }
     - { name: Code, url: "https://github.com/shuoyang129/Distrbution-based-Frame-Supervised-LDAL" }
-  bib: /images/MM23.bib
+  bib: /resources/bibs/MM23.bib
 
 - badge: IJCAI 2022
   title: "Entity-aware and Motion-aware Transformers for Language-driven Action Localization"
@@ -176,13 +176,13 @@
   venue: International Joint Conference on Artificial Intelligence
   venue_short: IJCAI
   year: 2022
-  thumb: /images/IJCAI22.png
+  thumb: /resources/thumbs/IJCAI22.png
   scholar: "JJEEfUIAAAAJ:ufrVoPGSRksC"
   selected: true
   links:
     - { name: Paper, url: "https://www.ijcai.org/proceedings/2022/0216.pdf" }
     - { name: Code, url: "https://github.com/shuoyang129/EAMAT/" }
-  bib: /images/IJCAI22.bib
+  bib: /resources/bibs/IJCAI22.bib
 
 - badge: CVPR 2020
   title: "High-Order Information Matters: Learning Relation and Topology for Occluded Person Re-Identification"
@@ -191,13 +191,13 @@
   venue: IEEE Conference on Computer Vision and Pattern Recognition
   venue_short: CVPR
   year: 2020
-  thumb: /images/CVPR20.png
+  thumb: /resources/thumbs/CVPR20.png
   scholar: "JJEEfUIAAAAJ:9yKSN-GCB0IC"
   selected: true
   links:
     - { name: Paper, url: "https://openaccess.thecvf.com/content_CVPR_2020/papers/Wang_High-Order_Information_Matters_Learning_Relation_and_Topology_for_Occluded_Person_CVPR_2020_paper.pdf" }
     - { name: Code, url: "https://github.com/wangguanan/HOReID/" }
-  bib: /images/CVPR20.bib
+  bib: /resources/bibs/CVPR20.bib
 
 - badge: TIP 2018
   title: "Joint Hand Detection and Rotation Estimation Using CNN"
@@ -206,13 +206,13 @@
   venue: IEEE Transactions on Image Processing
   venue_short: TIP
   year: 2018
-  thumb: /images/TIP18.png
+  thumb: /resources/thumbs/TIP18.png
   scholar: "JJEEfUIAAAAJ:u-x6o8ySG0sC"
   selected: true
   links:
-    - { name: Paper, url: "/images/TIP18.pdf" }
+    - { name: Paper, url: "/resources/pdfs/TIP18.pdf" }
     - { name: Project, url: "http://www.idengxm.com/handdetection/index.html" }
-  bib: /images/TIP18.bib
+  bib: /resources/bibs/TIP18.bib
 
 # ---------- Compact list (no thumbnail) ----------
 - badge: CVIU 2026
