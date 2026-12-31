@@ -36,6 +36,14 @@ bash run_server.sh
 
 仓库密钥 `GOOGLE_SCHOLAR_ID` 应设置为 Scholar 用户 ID（`JJEEfUIAAAAJ`）。
 
+GitHub Actions 的共享出口 IP 经常被 Google Scholar 拦截（`HTTP 403`）。这时可以在自己的电脑上运行：
+
+```bash
+bash google_scholar_crawler/update_local.sh
+```
+
+脚本会调用 `google_scholar_crawler/main.py`，确认 JSON 有效后，用临时 worktree 只把 `gs_data.json` 和 `gs_data_shieldsio.json` 推送到 `origin/google-scholar-stats`，不会改动你当前所在的分支。未设置 `GOOGLE_SCHOLAR_ID` 时，默认使用 `_config.yml` 中的 ID（`JJEEfUIAAAAJ`）。如果当前 shell 已设置 `HTTP_PROXY` 或 `HTTPS_PROXY`，爬虫会直接使用。
+
 ## 模板说明
 
 本站基于 Yi Ren 的 [AcadHomepage](https://github.com/RayeRen/acad-homepage.github.io) 搭建，并在此基础上调整了页面布局。页面还使用了 Font Awesome、Minimal Mistakes 与 Academic Pages，分别遵循其原有许可证。
