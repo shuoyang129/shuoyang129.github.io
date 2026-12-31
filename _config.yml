@@ -9,6 +9,7 @@
 title                    : "Shuo Yang (杨硕)"
 description              : "Shuo Yang (杨硕) is an Associate Professor at Shenzhen MSU-BIT University. His research focuses on Computer Vision, Vision & Language, and Embodied AI."
 repository               : "shuoyang129/shuoyang129.github.io"
+theme                    : null
 google_scholar_stats_use_cdn : true
 
 # google analytics
