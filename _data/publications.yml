@@ -10,6 +10,7 @@
   venue_short: IJCV
   year: 2026
   thumb: /images/IJCV2026.png
+  scholar: "JJEEfUIAAAAJ:MXK_kJrjxJIC"
   selected: true
   links:
     - { name: Paper, url: "https://arxiv.org/abs/2505.24282" }
@@ -73,6 +74,7 @@
   links:
     - { name: Paper, url: "https://arxiv.org/abs/2505.06663" }
     - { name: Code, url: "https://github.com/wangyongqi558/METOR" }
+  bib: /images/IJCAI2025.bib
 
 - badge: TPAMI 2025
   title: "End-to-end Open-vocabulary Video Visual Relationship Detection using Multi-modal Prompting"
@@ -86,6 +88,7 @@
   selected: true
   links:
     - { name: Paper, url: "https://arxiv.org/abs/2409.12499" }
+    - { name: PDF, url: "/images/TPAMI2025.pdf" }
     - { name: Code, url: "https://github.com/wangyongqi558/EOV-MMP-VidVRD" }
   bib: /images/TPAMI2025.bib
 
@@ -101,6 +104,7 @@
   selected: true
   links:
     - { name: Paper, url: "https://ojs.aaai.org/index.php/AAAI/article/view/32727" }
+    - { name: PDF, url: "/images/AAAI2025.pdf" }
   bib: /images/AAAI2025.bib
 
 - badge: TMM 2024
@@ -129,6 +133,7 @@
   selected: true
   links:
     - { name: Paper, url: "https://ojs.aaai.org/index.php/AAAI/article/view/28472/28919" }
+    - { name: PDF, url: "/images/AAAI2024.pdf" }
     - { name: Code, url: "https://github.com/wangyongqi558/MMP_OV_VidVRD" }
   bib: /images/AAAI24.bib
 

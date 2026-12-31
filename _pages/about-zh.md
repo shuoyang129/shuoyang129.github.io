@@ -3,6 +3,7 @@ permalink: /zh/
 lang: zh
 layout: minimal
 title: ""
+description: "杨硕，深圳北理莫斯科大学副教授。研究方向包括计算机视觉、视觉与语言、具身智能。"
 excerpt: ""
 ---
 
@@ -55,6 +56,13 @@ excerpt: ""
 - *2021.06* 加入 <a href="https://wuxinxiao.github.io/">吴心筱</a> 教授课题组。
 - *2020.03* <a href="https://arxiv.org/abs/2003.08177"><span>行人重识别</span></a> 论文被 <span class="venue">CVPR</span> 2020 录用（<span class="venue">CCF-A</span>）！
 </div>
+<div class="ml-more ml-news-more" hidden>
+  <button type="button" class="ml-more-toggle ml-news-toggle" aria-controls="news" aria-expanded="false"
+    data-more="查看更多" data-less="收起">
+    <span class="ml-more-toggle__label">查看更多</span>
+    <svg class="ml-more-toggle__icon" viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><path d="M3.5 6l4.5 4.5L12.5 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+</div>
 </section>
 
 <section class="ml-section" id="publications" markdown="0">
@@ -63,7 +71,7 @@ excerpt: ""
 <a href="https://scholar.google.com/citations?user=JJEEfUIAAAAJ" target="_blank" rel="noopener"><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations" alt="Google Scholar 引用"></a>
 <span><sup>*</sup> 共同一作 &nbsp;·&nbsp; <sup>†</sup> 通讯作者</span>
 </div>
-{% include publications.html zh=true step=5 %}
+{% include publications.html step=5 %}
 </section>
 
 <section class="ml-section" id="educations" markdown="0">
@@ -78,7 +86,7 @@ excerpt: ""
 <section class="ml-section" id="experiences" markdown="0">
 <h2>工作经历</h2>
 <ul class="ml-timeline">
-  <li><span class="ml-when">2024.06 - 至今</span><div><div class="ml-where"><a href="https://en.smbu.edu.cn/">深圳北理莫斯科大学</a> 副教授，深圳。</div></div></li>
+  <li><span class="ml-when">2024.06 - 至今</span><div><div class="ml-where"><a href="https://www.smbu.edu.cn/">深圳北理莫斯科大学</a> 副教授，深圳。</div></div></li>
   <li><span class="ml-when">2019.05 - 2020.02</span><div><div class="ml-where"><a href="https://en.megvii.com/">旷视科技</a> 研究实习生，北京。</div></div></li>
   <li><span class="ml-when">2017.07 - 2018.08</span><div><div class="ml-where"><a href="https://jr.jddinnovation.com/">京东金融</a> 算法工程师，北京。</div></div></li>
 </ul>

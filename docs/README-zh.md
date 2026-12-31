@@ -1,66 +1,41 @@
+# 杨硕 — 学术主页
 
-<h1 align="center">
-AcadHomepage
-</h1>
+这是 **杨硕（Shuo Yang）** 的个人学术主页仓库。杨硕现任深圳北理莫斯科大学副教授。
 
-<div align="center">
+- 英文页：[https://shuoyang129.github.io/](https://shuoyang129.github.io/)
+- 中文页：[https://shuoyang129.github.io/zh/](https://shuoyang129.github.io/zh/)
+- 仓库：[shuoyang129/shuoyang129.github.io](https://github.com/shuoyang129/shuoyang129.github.io)
+- [English README](../README.md)
 
-[![](https://img.shields.io/github/stars/RayeRen/acad-homepage.github.io)](https://github.com/RayeRen/acad-homepage.github.io)
-[![](https://img.shields.io/github/forks/RayeRen/acad-homepage.github.io)](https://github.com/RayeRen/acad-homepage.github.io)
-[![](https://img.shields.io/github/issues/RayeRen/acad-homepage.github.io)](https://github.com/RayeRen/acad-homepage.github.io)
-[![](https://img.shields.io/github/license/RayeRen/acad-homepage.github.io)](https://github.com/RayeRen/acad-homepage.github.io/blob/main/LICENSE)  | [English README](../README.md) 
+主页研究方向为计算机视觉、视觉与语言、具身智能。
 
-</div>
+## 目录说明
 
-<p align="center">一个现代、响应式的个人学术主页</p>
+- `_pages/about.md`、`_pages/about-zh.md`：中英文首页内容
+- `_data/publications.yml`：中英文共用的论文列表
+- `_config.yml`：站点标题、描述、作者信息与统计配置
+- `google_scholar_crawler/`：通过 GitHub Action 更新 `google-scholar-stats` 分支上的引用数据
 
+## 本地预览
 
-<p align="center">
-    <br>
-    <img src="./screenshot.png" width="100%"/>
-    <br>
-</p>
+1. 按 [Jekyll 安装说明](https://jekyllrb.com/docs/installation/) 安装 Ruby、Bundler 及相关构建工具。
+2. 在仓库根目录运行：
 
-一些例子：
-- [样例页面](https://rayeren.github.io/acad-homepage.github.io/)
-- [作者的个人主页](https://rayeren.github.io/)
+```bash
+bundle install
+bash run_server.sh
+```
 
-## 主要特点
-- **自动更新谷歌学术引用**: 借助谷歌学术爬虫和github action功能，本仓库可以自动更新作者的引用数和论文引用数。
-- **支持谷歌Analytics**: 你可以通过简单的配置来实现使用谷歌Analytics跟踪网页的流量。
-- **响应式的**: 此主页会针对不同的屏幕尺寸自动调整布局。
-- **美观而简约**: 此主页美观而简约，适合个人学术主页的搭建。
-- **搜索引擎优化**: 搜索引擎优化 (SEO) 帮助搜索引擎轻松找到您在主页上发布的信息，然后将其与类似网站进行排名，并获得排名优势。
+3. 打开 [http://127.0.0.1:23224](http://127.0.0.1:23224)。
 
-## Quick Start
+`run_server.sh` 会在 **23224** 端口启动带实时刷新的 Jekyll 服务。
 
-1. Fork本仓库到`USERNAME/USERNAME.github.io`，其中`USERNAME`是你的github用户名。
-1. 配置谷歌学术引用爬虫：
-    1. 在你的谷歌学术引用页面的url里找到你的谷歌学术ID：例如，在url https://scholar.google.com/citations?user=SCHOLAR_ID 中，`SCHOLAR_ID`部分即为你的谷歌学术ID。
-    1. 在github本仓库页面的`Settings -> Secrets -> Actions -> New repository secret`中，添加`GOOGLE_SCHOLAR_ID`变量：`name=GOOGLE_SCHOLAR_ID`、`value=SCHOLAR_ID`。
-    1. 在github本仓库页面的`Action`中，点击*"I understand my workflows, go ahead and enable them"*启用workflows by clicking *"。本action将会谷歌学术引用的统计量数据`gs_data.json`到本仓库的`google-scholar-stats`分支中。每次修改main分支的内容会触发该action。本action也会在每天08:00 UTC定时触发。
-1. 使用 [favicon-generator](https://redketchup.io/favicon-generator)生成favicon（网页icon文件），并下载所有文件到`REPO/images`。
-1. 修改主页配置文件[_config.yml](_config.yml):
-    1. `title`: 主页标题
-    1. `description`: 主页的描述
-    1. `repository`: USER_NAME/REPO_NAME  
-    1. `google_analytics_id` (可选的): 谷歌Analytics ID
-    1. SEO相关的键值 (可选的): 从搜索引擎的控制台里获得对应的ID (例如：Google, Bing and Baidu)，然后粘贴到这里。
-    1. `author`: 主页作者信息，包括其他网页、Email、所在城市、大学等。
-    1. 更多的配置信息在注释中有详细描述。
-1. 将你的主页内容添加到 [_pages/about.md](_pages/about.md).
-1. 你的主页将会被部署到`https://USERNAME.github.io`.
+## 引用数据更新
 
-## Debug Locally
+定时 GitHub Action 会抓取 Google Scholar 引用数据。如果 Scholar 拦截请求，或返回空数据、不完整数据，任务会失败，并保留上一次有效的 `google-scholar-stats` 文件。
 
-1. 使用`git clone`将本项目克隆到本地。
-1. 安装Jekyll的构建环境，包括`Ruby`、`RubyGems`、`GCC`和`Make`。可参考[该教程](https://jekyllrb.com/docs/installation/#requirements)。
-1. 运行 `bash run_server.sh` 来启动Jekyll实时重载服务器。
-1. 在浏览器里打开 [http://127.0.0.1:4000](http://127.0.0.1:4000)。如果你修改了网页的源码，服务器会自动重新编译并刷新页面。
-1. 当你修改完毕你的页面以后, 使用`git`命令，`commit`你的改动并`push`到你的github仓库中。
+仓库密钥 `GOOGLE_SCHOLAR_ID` 应设置为 Scholar 用户 ID（`JJEEfUIAAAAJ`）。
 
-# Acknowledge
+## 模板说明
 
-- AcadHomepage incorporates Font Awesome, which is distributed under the terms of the SIL OFL 1.1 and MIT License.
-- AcadHomepage is influenced by the github repo (mmistakes/minimal-mistakes)[https://github.com/mmistakes/minimal-mistakes], which is distributed under the MIT License.
-- AcadHomepage is influenced by the github repo (academicpages/academicpages.github.io)[https://github.com/academicpages/academicpages.github.io], which is distributed under the MIT License.
+本站基于 Yi Ren 的 [AcadHomepage](https://github.com/RayeRen/acad-homepage.github.io) 搭建，并在此基础上调整了页面布局。页面还使用了 Font Awesome、Minimal Mistakes 与 Academic Pages，分别遵循其原有许可证。

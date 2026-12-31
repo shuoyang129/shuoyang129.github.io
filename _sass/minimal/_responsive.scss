@@ -32,8 +32,10 @@
   }
 
   .ml-profile__card {
+    display: flex;
+    flex-direction: column;
     position: relative;
-    padding: 20px 16px 16px;
+    padding: 16px;
     border-radius: 16px;
   }
 
@@ -41,6 +43,12 @@
     display: flex;
     align-items: center;
     gap: 16px;
+    min-width: 0;
+  }
+
+  .ml-profile__text {
+    min-width: 0;
+    flex: 1 1 auto;
   }
 
   .ml-avatar-ring {
@@ -52,7 +60,10 @@
 
   .ml-avatar { border-width: 2px; }
 
-  .ml-name { font-size: 1.6rem; }
+  .ml-name {
+    font-size: 1.6rem;
+    overflow-wrap: anywhere;
+  }
   .ml-name__alt { display: inline; margin-left: 8px; font-size: 0.85rem; letter-spacing: 0.04em; }
   .ml-position { margin-top: 6px; }
 
@@ -62,10 +73,10 @@
   }
 
   .ml-tools {
-    position: absolute;
-    top: 12px;
-    right: 12px;
-    margin: 0;
+    order: -1;
+    position: static;
+    justify-content: flex-end;
+    margin: 0 0 12px;
   }
 
   .ml-nav {
@@ -128,10 +139,20 @@
   .ml-timeline li { grid-template-columns: 1fr; gap: 2px; }
 }
 
+@media (max-width: 430px) {
+  .ml-profile { padding: 12px 10px 0; }
+  .ml-profile__card { padding: 14px 12px 12px; }
+  .ml-profile__inner { gap: 12px; }
+  .ml-avatar-ring { width: 84px; }
+  .ml-name { font-size: 1.35rem; }
+  .ml-name__alt { display: block; margin: 2px 0 0; }
+  .ml-tools { margin-bottom: 10px; }
+  .ml-lang a, .ml-lang span { padding: 3px 10px; }
+}
+
 @media (max-width: 380px) {
-  .ml-avatar-ring { width: 86px; }
-  .ml-name { font-size: 1.4rem; }
-  .ml-tools { top: 10px; right: 10px; transform: scale(0.92); transform-origin: top right; }
+  .ml-avatar-ring { width: 76px; }
+  .ml-name { font-size: 1.25rem; }
 }
 
 @media print {
