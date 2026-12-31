@@ -10,6 +10,7 @@
   venue_short: AAAI
   year: 2027
   thumb: /images/AAAI2027.png
+  scholar: "JJEEfUIAAAAJ:Zph67rFs4hoC"
   selected: true
   links:
     - { name: Paper, url: "https://arxiv.org/abs/2612.41753" }
