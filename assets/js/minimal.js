@@ -93,8 +93,36 @@
     });
   });
 
+  /* ---------- News: show the latest items first ---------- */
+  document.querySelectorAll('.ml-news-toggle').forEach(function (btn) {
+    var section = document.getElementById(btn.getAttribute('aria-controls')) || btn.closest('.ml-section');
+    var list = section && section.querySelector('.ml-news ul');
+    var wrap = btn.closest('.ml-news-more');
+    if (!list) return;
+    var items = Array.prototype.slice.call(list.children);
+    var preview = 6;
+    if (items.length <= preview) return;
+    if (wrap) wrap.hidden = false;
+
+    var label = btn.querySelector('.ml-more-toggle__label') || btn;
+
+    function setExpanded(expanded) {
+      items.forEach(function (li, i) { li.hidden = !expanded && i >= preview; });
+      btn.setAttribute('aria-expanded', String(expanded));
+      label.textContent = btn.getAttribute(expanded ? 'data-less' : 'data-more');
+    }
+
+    btn.addEventListener('click', function () {
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      setExpanded(!expanded);
+      if (expanded && section) section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+    setExpanded(false);
+  });
+
   /* ---------- Show more publications: reveal `step` more per click ---------- */
   document.querySelectorAll('.ml-more-toggle').forEach(function (btn) {
+    if (btn.classList.contains('ml-news-toggle')) return;
     var list = document.getElementById(btn.getAttribute('aria-controls'));
     if (!list) return;
     var step = parseInt(list.getAttribute('data-step'), 10) || 5;

@@ -3,6 +3,7 @@ permalink: /zh/
 lang: zh
 layout: minimal
 title: ""
+description: "杨硕，深圳北理莫斯科大学副教授。研究方向包括计算机视觉、视觉与语言、具身智能。"
 excerpt: ""
 ---
 
@@ -36,6 +37,7 @@ excerpt: ""
 
 <div class="ml-news" markdown="1">
 - *2026.12* 一项 <span>具身机器人空间语义定位（3D grounding）与交互消歧</span> 研究获批 2027 年度 <span class="venue">广东省自然科学基金</span> 面上项目！
+- *2026.12* <a href="https://arxiv.org/abs/2612.41753"><span>多末端执行器三维可供性定位基准</span></a> 论文被 <span class="venue">AAAI</span> 2027 录用（<span class="venue">CCF-A</span>）！
 - *2026.10* <a href="https://link.springer.com/article/10.1007/s11263-026-03083-9"><span>语言驱动的动作定位</span></a> 论文被 <span class="venue">IJCV</span> 2026 录用（<span class="venue">CCF-A, 中科院一区, JCR Q1, IF=10.3</span>）！
 - *2026.07* <a href="https://www.sciencedirect.com/science/article/pii/S1077314226002432"><span>开放词汇多标签动作识别</span></a> 论文被 <span class="venue">CVIU</span> 2026 录用（<span class="venue">CCF-B, JCR Q2, IF=3.6</span>）！
 - *2026.05* <a href="https://openreview.net/forum?id=tkOMvqB6E9"><span>交互式三维场景定位（3D grounding）框架与数据集</span></a> 论文被 <span class="venue">ICML</span> 2026 录用（<span class="venue">CCF-A</span>）！
@@ -55,6 +57,13 @@ excerpt: ""
 - *2021.06* 加入 <a href="https://wuxinxiao.github.io/">吴心筱</a> 教授课题组。
 - *2020.03* <a href="https://arxiv.org/abs/2003.08177"><span>行人重识别</span></a> 论文被 <span class="venue">CVPR</span> 2020 录用（<span class="venue">CCF-A</span>）！
 </div>
+<div class="ml-more ml-news-more" hidden>
+  <button type="button" class="ml-more-toggle ml-news-toggle" aria-controls="news" aria-expanded="false"
+    data-more="查看更多" data-less="收起">
+    <span class="ml-more-toggle__label">查看更多</span>
+    <svg class="ml-more-toggle__icon" viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><path d="M3.5 6l4.5 4.5L12.5 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+</div>
 </section>
 
 <section class="ml-section" id="publications" markdown="0">
@@ -63,7 +72,7 @@ excerpt: ""
 <a href="https://scholar.google.com/citations?user=JJEEfUIAAAAJ" target="_blank" rel="noopener"><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations" alt="Google Scholar 引用"></a>
 <span><sup>*</sup> 共同一作 &nbsp;·&nbsp; <sup>†</sup> 通讯作者</span>
 </div>
-{% include publications.html zh=true step=5 %}
+{% include publications.html step=5 %}
 </section>
 
 <section class="ml-section" id="educations" markdown="0">
@@ -78,7 +87,7 @@ excerpt: ""
 <section class="ml-section" id="experiences" markdown="0">
 <h2>工作经历</h2>
 <ul class="ml-timeline">
-  <li><span class="ml-when">2024.06 - 至今</span><div><div class="ml-where"><a href="https://en.smbu.edu.cn/">深圳北理莫斯科大学</a> 副教授，深圳。</div></div></li>
+  <li><span class="ml-when">2024.06 - 至今</span><div><div class="ml-where"><a href="https://www.smbu.edu.cn/">深圳北理莫斯科大学</a> 副教授，深圳。</div></div></li>
   <li><span class="ml-when">2019.05 - 2020.02</span><div><div class="ml-where"><a href="https://en.megvii.com/">旷视科技</a> 研究实习生，北京。</div></div></li>
   <li><span class="ml-when">2017.07 - 2018.08</span><div><div class="ml-where"><a href="https://jr.jddinnovation.com/">京东金融</a> 算法工程师，北京。</div></div></li>
 </ul>

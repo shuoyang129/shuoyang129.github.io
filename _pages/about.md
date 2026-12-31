@@ -3,6 +3,7 @@ permalink: /
 lang: en
 layout: minimal
 title: ""
+description: "Shuo Yang (杨硕) is an Associate Professor at Shenzhen MSU-BIT University. His research focuses on Computer Vision, Vision & Language, and Embodied AI."
 excerpt: ""
 redirect_from:
   - /about/
@@ -39,6 +40,7 @@ redirect_from:
 
 <div class="ml-news" markdown="1">
 - *2026.12* A project on interactive disambiguation for embodied <span>3D grounding</span> has been funded by the 2027 General Program of the <span class="venue">Guangdong Basic and Applied Basic Research Foundation</span>!
+- *2026.12* A <a href="https://arxiv.org/abs/2612.41753"><span>multi-end-effector 3D affordance grounding benchmark</span></a> paper is accepted by <span class="venue">AAAI</span> 2027 (<span class="venue">CCF-A</span> conference)!
 - *2026.10* A <a href="https://link.springer.com/article/10.1007/s11263-026-03083-9"><span>language-driven action localization</span></a> paper is accepted by <span class="venue">IJCV</span> 2026 (<span class="venue">CCF-A, 中科院一区, JCR Q1, IF=10.3</span>)!
 - *2026.07* An <a href="https://www.sciencedirect.com/science/article/pii/S1077314226002432"><span>open-vocabulary multi-label action recognition</span></a> paper is accepted by <span class="venue">CVIU</span> 2026 (<span class="venue">CCF-B, JCR Q2, IF=3.6</span>)!
 - *2026.05* An <a href="https://openreview.net/forum?id=tkOMvqB6E9"><span>interactive 3D grounding framework and dataset</span></a> paper is accepted by <span class="venue">ICML</span> 2026 (<span class="venue">CCF-A</span> conference)!
@@ -47,16 +49,23 @@ redirect_from:
 - *2025.04* A <a href="https://www.ijcai.org/proceedings/2025/0223.pdf"><span>video visual relationship detection</span></a> paper is accepted by <span class="venue">IJCAI</span> 2025 (<span class="venue">CCF-A</span> conference)!
 - *2025.04* A <a href="https://ieeexplore.ieee.org/abstract/document/10966052/"><span>video visual relationship detection</span></a> paper is accepted by <span class="venue">IEEE TPAMI</span> 2025 (<span class="venue">CCF-A, 中科院一区, JCR Q1, IF=20.8</span>)!
 - *2025.01* An <a href="https://crad.ict.ac.cn/article/cstr/32373.14.issn1000-1239.202440522"><span>open-vocabulary multi-label action classification</span></a> paper is published in <span class="venue">《计算机研究与发展》</span> 2025 (CCF-A Chinese, IF=2.65)!
-- *2024.12* A <a href="https://ojs.aaai.org/index.php/AAAI/article/view/32727"><span>video Summarization </span></a> paper is accepted by <span class="venue">AAAI</span> 2025 (<span class="venue">CCF-A</span> conference)!
-- *2024.10* An <a href="https://ieeexplore.ieee.org/abstract/document/10740465"><span>image-text matching</span></a> paper is accepted by <span class="venue">IEEE Signal Processing Letter</span> 2024 (<span class="venue">JCR Q2, 中科院三区, IF=3.2</span>)!
-- *2024.10* A <a href="https://link.springer.com/chapter/10.1007/978-981-97-8620-6_38"><span> language-driven action localization</span></a> paper is accepted by <span class="venue">PRCV</span> 2024 (CCF-C conference)!
-- *2024.06* I graduated from Beijing Institute of Technology (北京理工大学) and got a position as an Associate Professor at <a href="https://www.smbu.edu.cn/info/5731/106871.htm"> Shenzhen MSU-BIT University (深圳北理莫斯科大学)! </a>
+- *2024.12* A <a href="https://ojs.aaai.org/index.php/AAAI/article/view/32727"><span>video summarization</span></a> paper is accepted by <span class="venue">AAAI</span> 2025 (<span class="venue">CCF-A</span> conference)!
+- *2024.10* An <a href="https://ieeexplore.ieee.org/abstract/document/10740465"><span>image-text matching</span></a> paper is accepted by <span class="venue">IEEE Signal Processing Letters</span> 2024 (<span class="venue">JCR Q2, 中科院三区, IF=3.2</span>)!
+- *2024.10* A <a href="https://link.springer.com/chapter/10.1007/978-981-97-8620-6_38"><span>language-driven action localization</span></a> paper is accepted by <span class="venue">PRCV</span> 2024 (CCF-C conference)!
+- *2024.06* I graduated from Beijing Institute of Technology (北京理工大学) and got a position as an Associate Professor at <a href="https://en.smbu.edu.cn/">Shenzhen MSU-BIT University (深圳北理莫斯科大学)</a>!
 - *2024.02* A <a href="https://ieeexplore.ieee.org/document/10449438"><span>language-driven action localization</span></a> paper is accepted by <span class="venue">IEEE TMM</span> 2024 (<span class="venue">中科院一区, JCR Q1, IF=7.3</span>)!
 - *2023.12* A <a href="https://ojs.aaai.org/index.php/AAAI/article/view/28472"><span>video visual relationship detection</span></a> paper is accepted by <span class="venue">AAAI</span> 2024 (<span class="venue">CCF-A</span> conference)!
 - *2023.07* A <a href="https://dl.acm.org/doi/10.1145/3581783.3612512"><span>frame-supervised language-driven action localization</span></a> paper is accepted by <span class="venue">ACM MM</span> 2023 (<span class="venue">CCF-A</span> conference)!
-- *2022.04* A <a href="http://arxiv.org/abs/2205.05854"><span> language-driven action localization</span></a> paper is accepted by <span class="venue">IJCAI</span> 2022 (<span class="venue">CCF-A</span> conference)!
-- *2021.06* I attend a new research group under supervised by Prof.<a href="https://wuxinxiao.github.io/">Xinxiao Wu.</a>
+- *2022.04* A <a href="http://arxiv.org/abs/2205.05854"><span>language-driven action localization</span></a> paper is accepted by <span class="venue">IJCAI</span> 2022 (<span class="venue">CCF-A</span> conference)!
+- *2021.06* I joined a new research group supervised by Prof. <a href="https://wuxinxiao.github.io/">Xinxiao Wu</a>.
 - *2020.03* A <a href="https://arxiv.org/abs/2003.08177"><span>person re-identification</span></a> paper is accepted by <span class="venue">CVPR</span> 2020 (<span class="venue">CCF-A</span> conference)!
+</div>
+<div class="ml-more ml-news-more" hidden>
+  <button type="button" class="ml-more-toggle ml-news-toggle" aria-controls="news" aria-expanded="false"
+    data-more="Show more" data-less="Show less">
+    <span class="ml-more-toggle__label">Show more</span>
+    <svg class="ml-more-toggle__icon" viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><path d="M3.5 6l4.5 4.5L12.5 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
 </div>
 </section>
 
@@ -66,14 +75,14 @@ redirect_from:
 <a href="https://scholar.google.com/citations?user=JJEEfUIAAAAJ" target="_blank" rel="noopener"><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations" alt="Google Scholar citations"></a>
 <span><sup>*</sup> equal contribution &nbsp;·&nbsp; <sup>†</sup> corresponding author</span>
 </div>
-{% include publications.html zh=false step=5 %}
+{% include publications.html step=5 %}
 </section>
 
 <section class="ml-section" id="educations" markdown="0">
 <h2>Education</h2>
 <ul class="ml-timeline">
-  <li><span class="ml-when">2018.09 - 2024.06</span><div><div class="ml-where">Ph.D. in Computer Science, School of Computer Science &amp; Technology, Beijing Institute of Technology</div><div class="ml-note">Advisor: <a href="https://cs.bit.edu.cn/szdw/jsml/bssds/e33ed58303834b8bacb757f38538e00d.htm">Shuliang Wang</a>(2018.09 - 2021.06) and <a href="https://wuxinxiao.github.io/">Xinxiao Wu</a> from 2021.06.</div></div></li>
-  <li><span class="ml-when">2014.09 - 2017.07</span><div><div class="ml-where">M.S. in Computer Science, Institute of Software, Chinese Academic of Science</div><div class="ml-note">Advisor: <a href="http://www.idengxm.com/">Xiaoming Deng</a>.</div></div></li>
+  <li><span class="ml-when">2018.09 - 2024.06</span><div><div class="ml-where">Ph.D. in Computer Science, School of Computer Science &amp; Technology, Beijing Institute of Technology</div><div class="ml-note">Advisor: <a href="https://cs.bit.edu.cn/szdw/jsml/bssds/e33ed58303834b8bacb757f38538e00d.htm">Shuliang Wang</a> (2018.09 - 2021.06) and <a href="https://wuxinxiao.github.io/">Xinxiao Wu</a> from 2021.06.</div></div></li>
+  <li><span class="ml-when">2014.09 - 2017.07</span><div><div class="ml-where">M.S. in Computer Science, Institute of Software, Chinese Academy of Sciences</div><div class="ml-note">Advisor: <a href="http://www.idengxm.com/">Xiaoming Deng</a>.</div></div></li>
   <li><span class="ml-when">2010.09 - 2014.07</span><div><div class="ml-where">B.S. in Computer Science, School of Information, Beijing Union University.</div></div></li>
 </ul>
 </section>

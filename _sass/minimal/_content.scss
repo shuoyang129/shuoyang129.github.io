@@ -137,13 +137,9 @@
 
 /* ---------- News ---------- */
 .ml-news {
-  max-height: 340px;
-  overflow-y: auto;
-  padding-right: 6px;
-  scrollbar-width: thin;
-  scrollbar-color: var(--line) transparent;
-
   ul { margin: 0; padding: 0; list-style: none; }
+
+  li[hidden] { display: none !important; }
 
   /* Date is pinned to the left; the rest of the item flows as normal inline text. */
   li {
@@ -397,7 +393,7 @@
 .ml-more-toggle__icon { transition: transform 0.25s ease; }
 .ml-more-toggle[aria-expanded="true"] .ml-more-toggle__icon { transform: rotate(180deg); }
 
-.ml-pubs-compact[hidden], .ml-pub[hidden] { display: none !important; }
+.ml-pubs-compact[hidden], .ml-pub[hidden], .ml-news-more[hidden] { display: none !important; }
 
 .ml-pubs-compact {
   margin: 22px 0 0;

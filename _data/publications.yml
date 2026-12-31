@@ -2,6 +2,23 @@
 # authors: use <b>Shuo Yang</b> for self, <sup>*</sup> equal contribution, <sup>†</sup> corresponding.
 # selected: true -> shown with thumbnail; false -> compact "more" list.
 
+- badge: AAAI 2027
+  title: "EEAfford: A Benchmark for Multi-End-Effector 3D Affordance Grounding"
+  url: https://arxiv.org/abs/2612.41753
+  authors: "Zeqi Liu, Rongjiang Zhu, Junyu Chen, <b>Shuo Yang</b><sup>†</sup>, Xinxiao Wu<sup>†</sup>"
+  venue: AAAI Conference on Artificial Intelligence
+  venue_short: AAAI
+  year: 2027
+  thumb: /images/AAAI2027.png
+  scholar: "JJEEfUIAAAAJ:Zph67rFs4hoC"
+  selected: true
+  links:
+    - { name: Paper, url: "https://arxiv.org/abs/2612.41753" }
+    - { name: Project, url: "https://n6isy.github.io/EEAfford-page/" }
+    - { name: Code, url: "https://github.com/N6isy/EEAfford" }
+    - { name: Dataset, url: "https://huggingface.co/datasets/liuzhuoqing/EEAfford-Dataset" }
+  bib: /images/AAAI2027.bib
+
 - badge: IJCV 2026
   title: "LLM-Powered Query Expansion for Enhancing Boundary Prediction in Language-Driven Action Localization"
   url: https://link.springer.com/article/10.1007/s11263-026-03083-9
@@ -10,6 +27,7 @@
   venue_short: IJCV
   year: 2026
   thumb: /images/IJCV2026.png
+  scholar: "JJEEfUIAAAAJ:MXK_kJrjxJIC"
   selected: true
   links:
     - { name: Paper, url: "https://arxiv.org/abs/2505.24282" }
@@ -73,6 +91,7 @@
   links:
     - { name: Paper, url: "https://arxiv.org/abs/2505.06663" }
     - { name: Code, url: "https://github.com/wangyongqi558/METOR" }
+  bib: /images/IJCAI2025.bib
 
 - badge: TPAMI 2025
   title: "End-to-end Open-vocabulary Video Visual Relationship Detection using Multi-modal Prompting"
@@ -86,6 +105,7 @@
   selected: true
   links:
     - { name: Paper, url: "https://arxiv.org/abs/2409.12499" }
+    - { name: PDF, url: "/images/TPAMI2025.pdf" }
     - { name: Code, url: "https://github.com/wangyongqi558/EOV-MMP-VidVRD" }
   bib: /images/TPAMI2025.bib
 
@@ -101,6 +121,7 @@
   selected: true
   links:
     - { name: Paper, url: "https://ojs.aaai.org/index.php/AAAI/article/view/32727" }
+    - { name: PDF, url: "/images/AAAI2025.pdf" }
   bib: /images/AAAI2025.bib
 
 - badge: TMM 2024
@@ -129,6 +150,7 @@
   selected: true
   links:
     - { name: Paper, url: "https://ojs.aaai.org/index.php/AAAI/article/view/28472/28919" }
+    - { name: PDF, url: "/images/AAAI2024.pdf" }
     - { name: Code, url: "https://github.com/wangyongqi558/MMP_OV_VidVRD" }
   bib: /images/AAAI24.bib
 
